@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela login</title>
+</head>
+ 
+<body>
+ 
+    <h1>login</h1>
+    <form id="login-form">
+        <input type="text" placeholder="Nome do usuário" required id="username">
+        <input type="password" placeholder="Digite sua senha" required id="password">
+ 
+        <button type="submit">Enviar</button>
+ 
+ 
+    </form>
+    <p id="message"></p>
+ 
+    <script>
+        const form = document.getElementById('login-form');
+        const message = document.getElementById('message');
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+           
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+ 
+            if (username === 'admin' && password === 'admin123') {
+                message.textContent = 'Login bem-sucedido!';
+            } else {
+                message.textContent = 'Nome de usuário ou senha incorretos.';
+            }
+        })
+       
+    </script>
+ 
+ 
+ 
+</body>
+ 
+</html>
